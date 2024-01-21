@@ -10,7 +10,7 @@ To use these commands, You need to have the permission nodes associated with the
 
 ### Command Usage
 
-Aliases for Vouchers commands include `/eternaltags`, All commands and aliases can be modified in `/plugins/Vouchers/commands/vouchers.yml`. Anytime you see `<`brackets`>` in a command, you are required to include that argument in your command. If the command arguments contain a `[`brackets`]`, This argument is optional and can be ignored.
+All commands and aliases can be modified in `/plugins/Vouchers/commands/vouchers.yml`. Anytime you see `<`brackets`>` in a command, you are required to include that argument in your command. If the command arguments contain a `[`brackets`]`, This argument is optional and can be ignored.
 
 ## Commands & Permissions
 
