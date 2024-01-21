@@ -1,4 +1,4 @@
-> ![Build](https://img.shields.io/github/actions/workflow/status/Oribuin/Vouchers/gradle.yml?color=%2300B4DB&style=for-the-badge) ![BStats Server Count](https://img.shields.io/bstats/servers/20798?color=%2300B4DB&style=for-the-badge) ![BStats Player Count](https://img.shields.io/bstats/players/20798?color=%2300B4DB&style=for-the-badge) ![Downloads](https://img.shields.io/spiget/downloads/91842?color=00B4DB&style=for-the-badge)
+> ![Build](https://img.shields.io/github/actions/workflow/status/Oribuin/Vouchers/gradle.yml?color=%2300B4DB&style=for-the-badge) ![BStats Server Count](https://img.shields.io/bstats/servers/20798?color=%2300B4DB&style=for-the-badge) ![BStats Player Count](https://img.shields.io/bstats/players/20798?color=%2300B4DB&style=for-the-badge) ![Downloads](https://img.shields.io/spiget/downloads/114633?color=00B4DB&style=for-the-badge)
 
 
 ### What is Vouchers?
